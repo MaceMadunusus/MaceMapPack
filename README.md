@@ -13,6 +13,12 @@ A set of new work in progress maps for testing in Movie Battles II. Designed aro
 ![CTF Kashyyyk 1](CTFKashyyyk1.jpg)
 ![CTF Kashyyyk 2](CTFKashyyyk2.jpg)
 
+
+![Backstreets Conquest](CQBackstreets1.jpg)
+![Backstreets Conquest Domniation](CQBackStreetsNight1.jpg)
+![Scarif Conquest](CQScarif1.jpg)
+![Enclave Conquest](CQEnclave1.jpg)
+
 # Additional Credits
 - NozySpy - Starmap hologram textures.
 - SMoKE - Original base, textures, etc. for Enclave.
